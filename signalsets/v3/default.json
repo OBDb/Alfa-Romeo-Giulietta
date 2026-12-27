@@ -82,7 +82,7 @@
   ]},
 { "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "18E4"}, "freq": 1,
   "signals": [
-    {"id": "GIULIETTA_PARTICULATE_FILTER_CHARGE", "path": "Engine", "fmt": { "len": 16, "max": 99.999856, "mul": 0.0015259, "unit": "percent" }, "name": "Particulate filter charge"}
+    {"id": "GIULIETTA_PARTICULATE_FILTER_CHARGE", "path": "Engine", "fmt": { "len": 16, "max": 99.9998, "mul": 0.0015259, "unit": "percent" }, "name": "Particulate filter charge"}
   ]},
 { "hdr": "DA10", "rax": "10", "din": "03", "dbg": true, "cmd": {"22": "18ED"}, "freq": 1,
   "signals": [
@@ -154,7 +154,7 @@
   ]},
 { "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "380B"}, "freq": 1,
   "signals": [
-    {"id": "GIULIETTA_PARTICULATE_FILTER_REGEN", "path": "Engine", "fmt": { "len": 16, "max": 99.999856, "mul": 0.0015259, "unit": "percent" }, "name": "Particulate filter regen"}
+    {"id": "GIULIETTA_PARTICULATE_FILTER_REGEN", "path": "Engine", "fmt": { "len": 16, "max": 99.9998, "mul": 0.0015259, "unit": "percent" }, "name": "Particulate filter regen"}
   ]}
 ]
 }
