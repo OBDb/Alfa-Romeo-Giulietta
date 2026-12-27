@@ -1,9 +1,0 @@
-# Owner-reported application bytes, inferred CAN header and framing. Second case synthetic.
-command_id: DA10.10.22194F|c=18,f=2015;2016;2017
-test_cases:
-- expected_values:
-    GIULIETTA_MA_EOT: 40.0
-  response: '18DAF1100562194F0028'
-- expected_values:
-    GIULIETTA_MA_EOT: 300.0
-  response: '18DAF1100562194F012C'

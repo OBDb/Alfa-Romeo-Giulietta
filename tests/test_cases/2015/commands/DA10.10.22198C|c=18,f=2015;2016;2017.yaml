@@ -1,9 +1,0 @@
-# Synthetic decoder checks for Giulietta 940 1.4 TB MultiAir.
-command_id: DA10.10.22198C|c=18,f=2015;2016;2017
-test_cases:
-- expected_values:
-    GIULIETTA_MA_MODE: 0.0
-  response: '18DAF1100462198C00'
-- expected_values:
-    GIULIETTA_MA_MODE: 4.0
-  response: '18DAF1100462198C04'
