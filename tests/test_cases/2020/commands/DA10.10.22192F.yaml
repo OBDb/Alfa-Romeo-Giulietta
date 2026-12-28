@@ -1,0 +1,5 @@
+command_id: DA10.10.22192F
+test_cases:
+- expected_values:
+    GIULIETTA_AC_P: 2.398
+  response: 18DAF1100562192F04AF
