@@ -96,11 +96,11 @@
   "signals": [
     {"id": "GIULIETTA_CRUISE_CONTROL_TARGET", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "kilometersPerHour" }, "name": "Cruise control, target"}
   ]},
-{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "192D"}, "freq": 1,
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "192D"}, "freq": 1, "dbgfilter": { "to": 2019 },
   "signals": [
     {"id": "GIULIETTA_GEAR_AT", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Current gear, automatic"}
   ]},
-{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "192F"}, "freq": 1,
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "192F"}, "freq": 1, "dbgfilter": { "to": 2019 },
   "signals": [
     {"id": "GIULIETTA_AC_P", "path": "Engine", "fmt": { "len": 16, "max": 131.07, "div": 500, "unit": "bars" }, "name": "Air conditioning pressure"}
   ]},
@@ -116,7 +116,7 @@
   "signals": [
     {"id": "GIULIETTA_EOT", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
-{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "195A"}, "freq": 1,
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "195A"}, "freq": 1, "dbgfilter": { "to": 2019 },
   "signals": [
     {"id": "GIULIETTA_TURBO_BOOST_PRESSURE", "path": "Engine", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "kilopascal" }, "name": "Turbo boost pressure"}
   ]},
@@ -132,7 +132,7 @@
   "signals": [
     {"id": "GIULIETTA_VVT_OIL_TEMPERATURE_2", "path": "Engine", "fmt": { "len": 16, "max": 4095.9375, "div": 16, "unit": "celsius" }, "name": "Variable valve timing oil temperature"}
   ]},
-{ "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "2001"}, "freq": 1,
+{ "hdr": "DA10", "rax": "10", "cmd": {"22": "2001"}, "freq": 1, "dbgfilter": { "to": 2019 },
   "signals": [
     {"id": "GIULIETTA_ODO_ECU", "path": "Engine", "fmt": { "len": 24, "max": 1677721.5, "div": 10, "unit": "kilometers" }, "name": "Odometer, engine controller"}
   ]},

@@ -1,0 +1,5 @@
+command_id: DA10.10.22195A
+test_cases:
+- expected_values:
+    GIULIETTA_TURBO_BOOST_PRESSURE: 105.5
+  response: 18DAF1100562195A041F

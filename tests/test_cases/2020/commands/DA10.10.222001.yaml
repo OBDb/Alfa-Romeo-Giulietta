@@ -1,0 +1,5 @@
+command_id: DA10.10.222001
+test_cases:
+- expected_values:
+    GIULIETTA_ODO_ECU: 60408.4
+  response: 18DAF110066220010937B4
